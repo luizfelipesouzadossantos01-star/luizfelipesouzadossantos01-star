@@ -1,44 +1,53 @@
 
-# Luiz Felipe
+# Hi there, I'm Luiz Felipe! 👋
 
-Estudante de Sistemas de Informação no IFBA — Campus Feira de Santana.
+ Information Systems undergraduate at IFBA, Brazil.
 
-Tenho interesse em desenvolvimento backend, automação de processos,
-integração de sistemas e infraestrutura de TI.
+ Interested in Backend Development, Automation, and IT Infrastructure.
 
-## Tecnologias
+ Developing open-source software and automation projects through LF-Automations.
 
-- Linguagens: Python, Bash, C e Java
-- Banco de dados: SQL e SQLite
-- Sistemas: Linux e redes de computadores
-- Ferramentas: Git, GitHub e Terminal
-- Integrações: APIs REST e APIs de inteligência artificial
+ Currently learning backend engineering, AWS Cloud, DevOps, and computer networks.
 
-## Projetos
+ Open to collaborating on open-source projects.
 
-### CCS Panel
-Ferramenta open source para administração de sistemas Linux,
-monitoramento, gerenciamento de arquivos e automação de tarefas.
+ Seeking internship opportunities in Brazil — remote or onsite in Feira de Santana, BA.
 
-[Repositório](https://github.com/LF-Automations/ccs-panel)
+## 🚀 Featured Projects
 
-### AuditoriaTISS
-Projeto de auditoria preventiva de faturamento de clínicas,
-voltado à identificação de inconsistências e apoio ao processo de revisão.
+| Project | Description |
+|---|---|
+| [CCS Panel](https://github.com/LF-Automations/ccs-panel) | Linux administration and system automation tool built with Bash. |
+| AuditoriaTISS | Preventive healthcare billing auditing project. |
+| INTEL | Python-based market intelligence and API integration tool. |
 
-### INTEL
-Ferramenta de pesquisa e inteligência de mercado desenvolvida
-em Python, utilizando integrações de APIs e armazenamento local.
+🏢 [LF-Automations](https://github.com/LF-Automations)
 
-## Atualmente estudando
+## 💻 Tech Stack
 
-- Desenvolvimento backend
-- Computação em nuvem
-- Redes e administração Linux
-- Engenharia e qualidade de software
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-## Contato
+## 📚 Currently Exploring
 
-[LinkedIn](https://www.linkedin.com/in/luiz-felipe-229772368)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-[LF-Automations](https://github.com/LF-Automations)
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.shion.dev/api?username=luizfelipesouzadossantos01-star&theme=dark&hide_border=true)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=luizfelipesouzadossantos01-star&theme=dark&hide_border=true&layout=compact)
+
+## 🌐 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-felipe-229772368)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizfelipesouzadossantos01@gmail.com)
