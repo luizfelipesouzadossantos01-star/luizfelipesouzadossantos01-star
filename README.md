@@ -1,23 +1,44 @@
-# Olá, eu sou Luiz Felipe 👋
 
-Estudante de **Sistemas de Informação (3º Semestre)**. 
-Focado em desenvolver soluções de alto impacto através de **Micro-SaaS** e automação de processos.
+# Luiz Felipe
 
----
+Estudante de Sistemas de Informação no IFBA — Campus Feira de Santana.
 
-### 🚀 Foco Atual
-* **Acadêmico:** Aprofundando conhecimentos em Arquitetura de Computadores, Estrutura de Dados e Lógica de Programação.
-* **Business:** Pesquisa e desenvolvimento de agentes de automação B2B com foco em eficiência e escalabilidade.
-* **Sistemas:** Otimização de fluxos de trabalho em ambiente **Linux Mint (Xfce)**.
+Tenho interesse em desenvolvimento backend, automação de processos,
+integração de sistemas e infraestrutura de TI.
 
-### 🛠️ Tecnologias e Ferramentas
-* **Linguagens:** Python (Automação/Data) e C (Acadêmico).
-* **Ambiente:** Linux Mint, Terminal, Git/GitHub.
-* **Interesses:** Arquitetura de Software, Micro-SaaS, IA Aplicada a Negócios.
+## Tecnologias
 
-### 📈 Objetivos para 2026/2027
-* Lançamento do primeiro MVP de um produto digital focado em automação B2B.
-* Domínio completo de infraestrutura escalável para operações solo.
+- Linguagens: Python, Bash, C e Java
+- Banco de dados: SQL e SQLite
+- Sistemas: Linux e redes de computadores
+- Ferramentas: Git, GitHub e Terminal
+- Integrações: APIs REST e APIs de inteligência artificial
 
----
-*“A eficiência técnica é a base para a liberdade empreendedora.”*
+## Projetos
+
+### CCS Panel
+Ferramenta open source para administração de sistemas Linux,
+monitoramento, gerenciamento de arquivos e automação de tarefas.
+
+[Repositório](https://github.com/LF-Automations/ccs-panel)
+
+### AuditoriaTISS
+Projeto de auditoria preventiva de faturamento de clínicas,
+voltado à identificação de inconsistências e apoio ao processo de revisão.
+
+### INTEL
+Ferramenta de pesquisa e inteligência de mercado desenvolvida
+em Python, utilizando integrações de APIs e armazenamento local.
+
+## Atualmente estudando
+
+- Desenvolvimento backend
+- Computação em nuvem
+- Redes e administração Linux
+- Engenharia e qualidade de software
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/luiz-felipe-229772368)
+
+[LF-Automations](https://github.com/LF-Automations)
