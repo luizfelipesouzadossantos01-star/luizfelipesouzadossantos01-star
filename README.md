@@ -19,7 +19,7 @@
 |---|---|
 | [CCS Panel](https://github.com/LF-Automations/ccs-panel) | Linux administration and system automation tool built with Bash. |
 | AuditoriaTISS | Preventive healthcare billing auditing project. |
-| .[INTEL](https://github.com/LF-Automations/intel) | Python-based market intelligence and API integration tool. |
+| [INTEL](https://github.com/LF-Automations/intel) | Python-based market intelligence and API integration tool. |
 
 🏢 [LF-Automations](https://github.com/LF-Automations)
 
